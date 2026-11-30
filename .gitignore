@@ -12,7 +12,6 @@ GreenPulse_Firmware/secrets.h
 # Private keys and certificates (AWS IoT Core)
 keys/
 *.pem
-temp_auto_push.bat
 *.crt
 *.key
 
@@ -32,10 +31,6 @@ project_summary.txt
 /backend/.wwebjs_auth
 /backend/.wwebjs_cache
 
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
 .gitignore
-branch_structure.json
 
 config.bat
